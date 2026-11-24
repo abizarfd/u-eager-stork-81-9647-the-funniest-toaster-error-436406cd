@@ -5,12 +5,16 @@
 // bagel files a complaint, and the toaster sides with the bagel — the
 // betrayal lands on the last word, the noun "bagel". Deadpan throughout,
 // no obvious 404/bread pun, one joke, single read.
+//
+// Revision: "the bagel jammed the slot" -> "a bagel jammed my slot"
+// ("my slot" puts the voice in the appliance's mouth), "has filed" ->
+// "filed" (tighter, same meaning).
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
 const ENTRY =
-  "Error: the bagel jammed the slot. The bagel has filed a complaint. I have sided with the bagel.";
+  "Error: a bagel jammed my slot. The bagel filed a complaint. I have sided with the bagel.";
 
 function main(): void {
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
